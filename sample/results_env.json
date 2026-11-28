@@ -1,0 +1,52 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "cpu": "x86_64",
+  "cpu_threads_used": 1,
+  "torch": "2.15.0+cu132",
+  "opencv": "5.0.0",
+  "onnxruntime": "1.29.0",
+  "cuda": null,
+  "backends": [
+    "opencv",
+    "torch-cpu",
+    "ort-cpu-fp32",
+    "ort-cpu-int8-minmax"
+  ],
+  "args": {
+    "ops": [
+      "gaussian",
+      "sobel"
+    ],
+    "ksizes": [
+      3,
+      5
+    ],
+    "backends": [
+      "opencv",
+      "torch-cpu",
+      "torch-cuda",
+      "ort-cpu-fp32",
+      "ort-cpu-int8"
+    ],
+    "batches": [
+      1,
+      32,
+      128
+    ],
+    "n_images": 256,
+    "n_calib": 64,
+    "size": [
+      224,
+      224
+    ],
+    "images": null,
+    "repeats": 5,
+    "warmup": 5,
+    "mode": "e2e",
+    "threads": 1,
+    "calib_method": "minmax",
+    "seed": 0,
+    "out": "results.csv"
+  }
+}
