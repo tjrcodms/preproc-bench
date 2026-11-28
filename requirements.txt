@@ -1,0 +1,10 @@
+numpy
+opencv-python-headless
+torch
+onnx
+onnxruntime
+psutil
+pandas
+matplotlib
+# optional: GPU power measurement
+# nvidia-ml-py
